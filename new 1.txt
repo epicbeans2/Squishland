@@ -1,0 +1,8 @@
+im assuming your doing this during like study hall or smth, but for your website, follow these steps:
+1. set your games tab up to have a submit game thing
+2. host your website in github
+3. get a cloudflare account
+4. host the github website using cloudflare
+5. get someone to share the website
+
+kablam

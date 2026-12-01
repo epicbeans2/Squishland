@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"
+<head>
+<!-- bruh get the hell out of my website's inspect >:( -->
+<link rel="icon" type="image/x-icon" href="./RESOURCES/favicon.ico">
+<link rel="stylesheet" href="./CSS/style.css" type="text/css">
+<title>Squishland</title>
+<meta charset="utf-8">
+</head>
+<body>
+<!-- audio tomfoolery --!>
+<audio id="bg-music" loop>
+<source src="./bgm1.mp3" type="audio/mpeg" volume=50%>
+</audio>
+<!-- overlay --!>
+<div id="enter-overlay">
+<h2>Welcome to My Website :D</h2>
+<p> to proceed to the website, please click or tap or do whatever you need to do on the button below(it starts the sound)</p>
+<button id="enter-btn"> E N T E R </button>
+</div>
+<h1>Hello, World!</h1>
+<p><img src="./RESOURCES/construction.gif" alt="man working on brick wall... FOREVER >:)" style="width: 100%; max-width: 360px; height: auto;"></p>
+<p>This website is still under construction :( </p>
+<!-- bruh get the hell out of my website's inspect >:( 
+stingus
+-->
+<P> this website is awesome though 
+you can do like a bajillion things here like watching this guy work on his own website :) </p>
+
+<p> list of stuff i gots to do
+<ul>
+<li>learn CSS &#x2713;</li>
+<li>impliment CSS &#x2713;</li>
+<li>make different pages that suit my or others wants, like..</li>
+<li>turning this into an unblocked games website</li>
+<li>maybe making my own browser docked music player? that'd be pretty cool</li>
+<li>pretty much make it like <a href="https://planetclue.com"> Planet Clue's Website</a></li>
+<li>make it mine >:) </li>
+<li> actually host the website </li>
+</ul></p>
+<p><img src="./RESOURCES/my chicky nugget.png" alt="big chicken nugget" style="width: 100%; max-width: 320px; height: auto;">
+^this MY blury chegeen nugget >:p you get your own >:( </p>
+anyways, heres the games website: <button type="button" onclick="window.location.href='./games.html'">games</button>
+<!-- Scripts go under here! --!>
+<script>
+document.addEventListener('click', function() {
+const music = document.getElementById('bg-music');
+music.play();
+}, { once: true }); // "{ once: true }"}
+</script>
+<script>
+const overlay =document.getElementById('enter-overlay');
+const enterbtn = document.getElementById('enter-btn');
+const music = document.getElementById('bg-music');
+enterbtn.addEventListener('click', () => {
+music.play();
+overlay.style.display = 'none';
+});
+</script>
+</body>
+</html>
